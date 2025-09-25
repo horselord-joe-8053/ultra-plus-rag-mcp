@@ -1,4 +1,4 @@
-# Generic RAG System
+# RAG System With MCP with LangChain for Structured Data
 
 A **profile-agnostic** Retrieval-Augmented Generation (RAG) system that seamlessly integrates **LangChain's powerful RAG capabilities** with **Model Context Protocol (MCP)** for enterprise-grade AI applications. This system dynamically adapts to different data schemas and use cases without code modifications, featuring **dynamic profile discovery**, **provider-agnostic AI integration**, and **automatic data sensitization**.
 
