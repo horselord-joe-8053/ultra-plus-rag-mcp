@@ -139,6 +139,7 @@ dmypy.json
 # Vector stores and embeddings
 vectorstore/
 embeddings/
+storage/
 *.faiss
 *.pkl
 *.pickle
